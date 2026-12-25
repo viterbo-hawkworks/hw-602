@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="assets/brand/banner.png" alt="HW-602 — HAWK WORKS planned hexacopter, never built" width="100%">
+</div>
+
 # HW-602 — Planned 6-prop aircraft, never constructed
 
 **Repository status:** stub — created 2026-12-25 from alumni recollection. The aircraft was never built, so this repository exists to preserve the **plan and parts inventory**. No files or inventory have been recovered yet.
@@ -47,3 +51,16 @@ No inventory has been recorded yet. Check the [where is everything](https://gith
 - 2026-12-25 — Jon Fortney (alumnus), initial recollection. Unverified. See [provenance](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/provenance.md).
 
 [Handbook](https://github.com/viterbo-hawkworks/hawkworks-handbook) · [Fleet register](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/fleet-register.md) · [How to contribute](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/how-to-contribute.md)
+
+---
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/viterbo-university-logo-white.png">
+    <img src="assets/brand/viterbo-university-logo.png" width="140" alt="Viterbo University">
+  </picture>
+</p>
+<p align="center">
+  <sub><strong>HAWK WORKS</strong> · Holistic Alliances Whose Knowledge Will Offer Resources for Kickstarting Success<br>
+  Viterbo University · La Crosse, Wisconsin · <a href="https://www.viterbo.edu/academics/college-engineering-letters-sciences/school-stem/hawk-works">Program page</a> · <a href="https://github.com/viterbo-hawkworks/hawkworks-handbook">Handbook</a> · <a href="https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/brand.md">Brand guide</a></sub>
+</p>
